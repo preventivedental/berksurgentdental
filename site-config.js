@@ -28,7 +28,7 @@
       mon: null,
       tue: null,
       wed: null,
-      thu: null,
+      thu: [12, 17],
       fri: [15, 19],
       sat: [8, 15]
     },
