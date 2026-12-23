@@ -28,7 +28,7 @@
       mon: null,
       tue: null,
       wed: null,
-      thu: null
+      thu: null,
       fri: null,
       sat: null
     },
