@@ -28,13 +28,13 @@
       mon: null,
       tue: null,
       wed: null,
-      thu: [12, 17],
-      fri: [15, 19],
-      sat: [8, 15]
+      thu: null
+      fri: null,
+      sat: null
     },
     closeSoonMinutes: 60,
     openSoonMinutes: 30,
-    announcement: "",
+    announcement: "🎄 Merry Christmas and Happy Holidays! 🎄\nWe're taking a short break and will be closed\nThursday, Dec 24 through Saturday, Dec 26.\n✨ Back Sunday, Dec 27 at 8:00 AM ✨\nThank you for your patience. See you soon!",
     statusOpen: "Open now until {time}",
     statusSoon: "Closing soon at {time}",
     statusOpeningSoon: "Opening soon at {time}",
